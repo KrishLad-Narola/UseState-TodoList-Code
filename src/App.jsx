@@ -26,16 +26,16 @@ function TodoApp() {
 
       <button className="bg-slate-800 text-white px-4 py-2 rounded-md"onClick={AddTask}>ADD</button>
 
-      <ul className='p-4 mt-4'>
+      <ol className='p-4 mt-4'>
         {task.map((item, index) => (
           <li key={index} className="flex justify-between items-center mb-2">
-            {item}
+            {index + 1} . {item}
             <button className="ml-4 bg-red-500 text-white px-2 py-1 rounded" onClick={() => DeleteTask(index)}>
               DELETE
             </button>
           </li>
         ))}
-      </ul>
+      </ol>
 
     </div>
   );
